@@ -1,0 +1,1 @@
+import{readFileSync as r}from'fs';console.log((''+r(process.argv[2]||0)).replace(/[a-z]/gi,c=>c<'a'?c.toLowerCase():c.toUpperCase()).replace(/\n*$/,''))
